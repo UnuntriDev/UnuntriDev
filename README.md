@@ -59,21 +59,21 @@ End-to-end MLOps pipeline for predicting apartment prices. DVC+MLflow registry+F
 
 ---
 
-### 3. Finport
-Portfolio analysis and investment risk assessment dashboard. Streamlit+real-time financial data.
-
-**Stack:** Streamlit, pandas, numpy, yfinance, plotly  
-**What I learned:** Data visualization, financial metrics, portfolio analysis  
-**Link:** [github.com/UnuntriDev/Finport](https://github.com/UnuntriDev/Finport)
-
----
-
-### 4. Data Cleaner
+### 3. Data Cleaner
 Full-stack data cleaning application. Smart Fix (auto-detect issues), async jobs, before/after diffs.
 
 **Stack:** Python (backend), React+TypeScript (frontend), async jobs  
 **What I learned:** Full-stack thinking, async programming, UI/backend integration  
 **Link:** [github.com/UnuntriDev/data-cleaner](https://github.com/UnuntriDev/data-cleaner)
+
+---
+
+### 4. Finport
+Portfolio analysis and investment risk assessment dashboard. Streamlit+real-time financial data.
+
+**Stack:** Streamlit, pandas, numpy, yfinance, plotly  
+**What I learned:** Data visualization, financial metrics, portfolio analysis  
+**Link:** [github.com/UnuntriDev/Finport](https://github.com/UnuntriDev/Finport)
 
 ---
 
@@ -83,8 +83,6 @@ Full-stack data cleaning application. Smart Fix (auto-detect issues), async jobs
 - LangChain & Agents (tool calling, ReAct loops, memory management)
 - Azure deeper (Functions, Container Apps production setup, cost management)
 - FastAPI Advanced (middleware, background tasks, websockets)
-
----
 
 ## Contact
 
