@@ -2,7 +2,7 @@
 
 **Python Developer | AI & Big Data**
 
-I'm studying AI and Big Data. Looking for a Junior Python Developer position — I prefer projects involving data, ML or backends, but interested in any Python-related work.
+I'm studying AI and Big Data. Looking for a Junior Python Developer position-I prefer projects involving data, ML or backends, but interested in any Python-related work.
 
 ---
 
@@ -34,7 +34,7 @@ I build solutions in Python, combining **AI & Big Data fundamentals with practic
 ### Frameworks & Tools
 - **FastAPI** (REST endpoints, Pydantic models, dependency injection, async)
 - **Streamlit** (rapid prototyping, dashboards, data apps)
-- **React** (components, hooks, API integration — supporting)
+- **React** (components, hooks, API integration-supporting)
 - **Git, PostgreSQL, Jupyter, VS Code, Linux/Bash**
 
 ---
@@ -51,7 +51,7 @@ Q&A assistant on PDF/CSV documents. Powered by Azure OpenAI (gpt-4o-mini ~$1/100
 ---
 
 ### 2. Price Predictor
-End-to-end MLOps pipeline for predicting apartment prices. DVC + MLflow registry + FastAPI + drift monitoring + conformal prediction intervals.
+End-to-end MLOps pipeline for predicting apartment prices. DVC+MLflow registry+FastAPI+drift monitoring+conformal prediction intervals.
 
 **Stack:** DVC, MLflow, FastAPI, Streamlit, scikit-learn, PostgreSQL  
 **What I learned:** Production ML pipeline, model versioning, monitoring, API deployment  
@@ -60,7 +60,7 @@ End-to-end MLOps pipeline for predicting apartment prices. DVC + MLflow registry
 ---
 
 ### 3. Finport
-Portfolio analysis and investment risk assessment dashboard. Streamlit + real-time financial data.
+Portfolio analysis and investment risk assessment dashboard. Streamlit+real-time financial data.
 
 **Stack:** Streamlit, pandas, numpy, yfinance, plotly  
 **What I learned:** Data visualization, financial metrics, portfolio analysis  
@@ -71,7 +71,7 @@ Portfolio analysis and investment risk assessment dashboard. Streamlit + real-ti
 ### 4. Data Cleaner
 Full-stack data cleaning application. Smart Fix (auto-detect issues), async jobs, before/after diffs.
 
-**Stack:** Python (backend), React + TypeScript (frontend), async jobs  
+**Stack:** Python (backend), React+TypeScript (frontend), async jobs  
 **What I learned:** Full-stack thinking, async programming, UI/backend integration  
 **Link:** [github.com/UnuntriDev/data-cleaner](https://github.com/UnuntriDev/data-cleaner)
 
@@ -97,9 +97,9 @@ Full-stack data cleaning application. Smart Fix (auto-detect issues), async jobs
 
 ## About Me
 
-- Python is my main — I prefer it for everything
+- Python is my main-I prefer it for everything
 - Interested in Big Data, data pipelines, analytics
 - Learning Azure, but open to AWS/GCP
 - Fascinated by LLMs and AI, but also solid backend & data infrastructure
 - For every problem I ask: "how do I scale it, automate it, monitor it?"
-- Prefer learning by building — more projects, fewer tutorials
+- Prefer learning by building-more projects, fewer tutorials
