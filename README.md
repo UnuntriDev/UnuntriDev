@@ -95,7 +95,7 @@ Portfolio analysis and investment risk assessment dashboard. Streamlit+real-time
 
 ## About Me
 
-- Python is my main-I prefer it for everything
+- I love python
 - Interested in Big Data, data pipelines, analytics
 - Learning Azure, but open to AWS/GCP
 - Fascinated by LLMs and AI, but also solid backend & data infrastructure
