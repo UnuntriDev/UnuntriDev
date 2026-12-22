@@ -1,103 +1,52 @@
-# Arkadiusz T. (UnuntriDev)
+# Arkadiusz T.
 
-**Python Developer | AI & Big Data**
+**AI Full-stack Developer**
 
-I'm studying AI and Big Data. Looking for a Junior Python Developer position-I prefer projects involving data, ML or backends, but interested in any Python-related work.
-
----
-
-## What I Do
-
-I build solutions in Python, combining **AI & Big Data fundamentals with practical engineering**:
-- LLM-based assistants (RAG, agents, prompting)
-- Data and ML pipelines (ETL, training, monitoring)
-- REST APIs and backend systems (FastAPI, async)
-- Data analysis and dashboards (pandas, SQL, Streamlit)
-- Full-stack applications integrating data with AI modules
-
----
-
-## Stack & Skills
-
-### Core
-- **Python** (3.10+, async/await, pydantic, pytest)
-- **SQL** (PostgreSQL, JOINs, CTEs, window functions, optimization)
-- **Machine Learning** (scikit-learn, pandas, numpy, embeddings, RAG)
-- **LLM & GenAI** (Azure OpenAI, LangChain, prompt engineering, cost optimization)
-
-### Cloud & DevOps
-- **Azure** (Azure OpenAI, AI Search, Container Registry, App Service)
-- **Docker** (image building, networking, volumes, docker-compose)
-- **MLOps** (DVC, MLflow registry, model versioning, drift monitoring)
-- **CI/CD** (GitHub Actions, basic automation)
-
-### Frameworks & Tools
-- **FastAPI** (REST endpoints, Pydantic models, dependency injection, async)
-- **Streamlit** (rapid prototyping, dashboards, data apps)
-- **React** (components, hooks, API integration-supporting)
-- **Git, PostgreSQL, Jupyter, VS Code, Linux/Bash**
-
----
+I work at [LexAlpha](https://lexalpha.pl), an AI platform for Polish lawyers. I'm also studying AI and
+Big Data. Most of what I build connects language models to real documents and data, from the database
+to the UI.
 
 ## Projects
 
-### 1. Azure RAG Chatbot
-Q&A assistant on PDF/CSV documents. Powered by Azure OpenAI (gpt-4o-mini ~$1/1000 queries) and Azure AI Search.
+### [Azure RAG](https://github.com/UnuntriDev/Azure-RAG)
 
-**Stack:** Azure OpenAI, Azure AI Search, LangChain, Streamlit, Python  
-**What I learned:** RAG patterns, Azure integration, cost optimization, hybrid search  
-**Link:** [github.com/UnuntriDev/azure-rag](https://github.com/UnuntriDev/azure-rag)
+Upload PDF, Word, Excel or CSV files and ask questions about them. Every answer cites the page, sheet
+or section it came from. It has a LangGraph agent with search, comparison and calculator tools, and
+each signed-in user searches only their own files.
 
----
+`Python` `FastAPI` `Azure OpenAI` `Azure AI Search` `LangGraph` `PostgreSQL` `Redis` `Next.js`
 
-### 2. Price Predictor
-End-to-end MLOps pipeline for predicting apartment prices. DVC+MLflow registry+FastAPI+drift monitoring+conformal prediction intervals.
+### [Price Predictor](https://github.com/UnuntriDev/Price-predictor)
 
-**Stack:** DVC, MLflow, FastAPI, Streamlit, scikit-learn, PostgreSQL  
-**What I learned:** Production ML pipeline, model versioning, monitoring, API deployment  
-**Link:** [github.com/UnuntriDev/Price-predictor](https://github.com/UnuntriDev/Price-predictor)
+Predicts apartment prices in Polish cities, with a price range next to each estimate. Data and models
+are versioned. The test set contains only listings the model has never seen: the mean error is about
+92,000 PLN and R² is 0.88. The
+[demo](https://huggingface.co/spaces/Ununtri/price-predictor) still runs an older model.
 
----
+`Python` `XGBoost` `MLflow` `DVC` `FastAPI` `Streamlit` `Docker`
 
-### 3. Data Cleaner
-Full-stack data cleaning application. Smart Fix (auto-detect issues), async jobs, before/after diffs.
+### [Invoice Manager](https://github.com/UnuntriDev/invoice-manager)
 
-**Stack:** Python (backend), React+TypeScript (frontend), async jobs  
-**What I learned:** Full-stack thinking, async programming, UI/backend integration  
-**Link:** [github.com/UnuntriDev/data-cleaner](https://github.com/UnuntriDev/data-cleaner)
+Handles a company's cost and sales invoices: XML and PDF import, an approval step and
+automatic categories for contractors. The import from KSeF, the Polish e-invoicing system, runs on
+sample data for now.
 
----
+`TypeScript` `Next.js` `Prisma` `PostgreSQL` `Playwright`
 
-### 4. Finport
-Portfolio analysis and investment risk assessment dashboard. Streamlit+real-time financial data.
+### [Winnica Nowizny](https://github.com/UnuntriDev/winnica-nowizny)
 
-**Stack:** Streamlit, pandas, numpy, yfinance, plotly  
-**What I learned:** Data visualization, financial metrics, portfolio analysis  
-**Link:** [github.com/UnuntriDev/Finport](https://github.com/UnuntriDev/Finport)
+[Website of a family vineyard](https://winnicanowizny.pl), built as a custom WordPress theme.
+The owners edit all content in the admin panel, and the site uses no cookies or tracking.
 
----
+`PHP` `WordPress` `Twig` `Vite` `Docker`
 
-## Currently Learning
+## What I use
 
-- Deep SQL (advanced queries, explain plans, indexes, optimization)
-- LangChain & Agents (tool calling, ReAct loops, memory management)
-- Azure deeper (Functions, Container Apps production setup, cost management)
-- FastAPI Advanced (middleware, background tasks, websockets)
+- **Backend:** Python, FastAPI, TypeScript, Node.js, PostgreSQL, Redis
+- **Frontend:** React, Next.js, Tailwind CSS
+- **AI and data:** Azure OpenAI, LangGraph, RAG, pandas, scikit-learn, MLflow
+- **Infrastructure:** Docker, GitHub Actions, Azure
 
 ## Contact
 
-- **LinkedIn:** https://www.linkedin.com/in/arkadiusz-tokarczyk
-- **Email:** ununtridev@gmail.com
-- **GitHub:** [@UnuntriDev](https://github.com/UnuntriDev)
-- **Location:** Kraków
-
----
-
-## About Me
-
-- I love python
-- Interested in Big Data, data pipelines, analytics
-- Learning Azure, but open to AWS/GCP
-- Fascinated by LLMs and AI, but also solid backend & data infrastructure
-- For every problem I ask: "how do I scale it, automate it, monitor it?"
-- Prefer learning by building-more projects, fewer tutorials
+[LinkedIn](https://www.linkedin.com/in/arkadiusz-tokarczyk) · ununtridev@gmail.com · Kraków
