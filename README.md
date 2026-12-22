@@ -49,4 +49,4 @@ The owners edit all content in the admin panel, and the site uses no cookies or 
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/arkadiusz-tokarczyk) · ununtridev@gmail.com · Kraków
+[LinkedIn](https://www.linkedin.com/in/arkadiusz-tokarczyk) || ununtridev@gmail.com || Kraków
